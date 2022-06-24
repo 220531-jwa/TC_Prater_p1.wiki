@@ -1,5 +1,4 @@
 # Week 1
-***
 ## Thursday June 23
 * Yesterday: Followed along with lecture to get the general rhythms of the new concepts introduced
    * Roadblocks Encountered: Sleep deprivation
