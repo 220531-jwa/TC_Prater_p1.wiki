@@ -11,6 +11,13 @@
 * Today: Get cucumber to read the .feature file, work on front-end forms and pagemaps 
    * Roadblocks Expected: Browsers being finicky about things
 
+# Week 2
+## Monday June 27
+* Yesterday: Got cucumber to read the .feature file
+   * Roadblocks Encountered: Friday work time let out early
+* Today: Work on front-end forms, get the login feature working
+   * Roadblocks Expected: Keeping the user logged in
+
 ## Template Date 
 * Yesterday: 
    * Roadblocks Encountered: 
