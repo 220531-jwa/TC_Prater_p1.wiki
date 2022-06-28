@@ -18,6 +18,12 @@
 * Today: Work on front-end forms, get the login feature working
    * Roadblocks Expected: Keeping the user logged in
 
+## Tuesday June 28
+* Yesterday: Login form & function working
+   * Roadblocks Encountered: Was sending ctx.status instead of ctx.json, server decided it didn't like how Postman formats JSON's
+* Today: Requisition view/creation forms, stretch goal of functionality for those forms
+   * Roadblocks Expected: large size of RequisitionRequest object making things cumbersome
+
 ## Template Date 
 * Yesterday: 
    * Roadblocks Encountered: 
