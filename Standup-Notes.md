@@ -24,6 +24,12 @@
 * Today: Requisition view/creation forms, stretch goal of functionality for those forms
    * Roadblocks Expected: large size of RequisitionRequest object making things cumbersome
 
+## Wednesday June 29  
+* Yesterday: Working on getting RequisitionRequests from the backend to the browser
+   * Roadblocks Encountered: RequisitionDAO refuses to run, returning errors whenever *called*, not just when it operates. 
+* Today: Fix whatever that mess is caused by, figure out display methods for RequisitionRequests
+   * Roadblocks Expected: Apparently, DAO goblins
+
 ## Template Date 
 * Yesterday: 
    * Roadblocks Encountered: 
