@@ -30,6 +30,12 @@
 * Today: Fix whatever that mess is caused by, figure out display methods for RequisitionRequests
    * Roadblocks Expected: Apparently, DAO goblins
 
+## Thursday June 30
+* Yesterday: Completed form for Requisition viewing, completed GET requests to populate it with data from database
+   * Roadblocks Encountered: RequisitionDAO wasn't initialized, causing aforementioned goblins; HTML datetime-local takes inputs in a different format than it outputs from what I could tell and so I had to find a workaround
+* Today: The viewing form is also an editing form, so take new data from there and pass it along to the database
+   * Roadblocks Expected: HTML being snippy, input validation
+
 ## Template Date 
 * Yesterday: 
    * Roadblocks Encountered: 
