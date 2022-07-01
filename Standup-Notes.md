@@ -36,6 +36,12 @@
 * Today: The viewing form is also an editing form, so take new data from there and pass it along to the database
    * Roadblocks Expected: HTML being snippy, input validation
 
+## Friday July 1 
+* Yesterday: Got the backend for request input done
+   * Roadblocks Encountered: Data transfer between JS and Java refused to work
+* Today: Get data transfer fixed, do backend for modifying requests 
+   * Roadblocks Expected: Low worker morale, split focus working on portfolio creation
+
 ## Template Date 
 * Yesterday: 
    * Roadblocks Encountered: 
