@@ -47,7 +47,7 @@
 ## Monday July 4 
 * Yesterday: Sought help from trainer about transfer error
    * Roadblocks Encountered: Transfer error unfixable in given time, forced to change the browser used from Firefox to Chrome
-* Today: Adjust datetime input to work with Chrome, request modification frontend & backend, "view all" page for requests, CSS styling, Junit & Cucumber tests, Powerpoint about the project
+* Today: Adjust datetime input to work with Chrome, request modification frontend & backend, "view all" page for requests, CSS styling, unit tests, logging, Powerpoint about the project
    * Roadblocks Expected: None in particular
 
 ## Template Date 
