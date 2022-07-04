@@ -40,7 +40,15 @@
 * Yesterday: Got the backend for request input done
    * Roadblocks Encountered: Data transfer between JS and Java refused to work
 * Today: Get data transfer fixed, do backend for modifying requests 
-   * Roadblocks Expected: Low worker morale, split focus working on portfolio creation
+   * Roadblocks Expected: Disrupted sleep, split focus working on portfolio creation
+
+# Week 3
+
+## Monday July 4 
+* Yesterday: Sought help from trainer about transfer error
+   * Roadblocks Encountered: Transfer error unfixable in given time, forced to change the browser used from Firefox to Chrome
+* Today: Adjust datetime input to work with Chrome, request modification frontend & backend, "view all" page for requests, CSS styling, Powerpoint about the project
+   * Roadblocks Expected: None in particular
 
 ## Template Date 
 * Yesterday: 
