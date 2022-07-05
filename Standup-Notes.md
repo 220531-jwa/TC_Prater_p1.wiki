@@ -50,6 +50,10 @@
 * Today: Adjust datetime input to work with Chrome, request modification frontend & backend, "view all" page for requests, CSS styling, unit tests, logging, Powerpoint about the project
    * Roadblocks Expected: None in particular
 
+## Tuesday July 5 
+* Final Results: Logging and test automation unfinished, CSS styling is sparse, and no attachments can be added. All other goals accomplished. 
+    * Roadblocks Encountered: Simple lack of time. 
+
 ## Template Date 
 * Yesterday: 
    * Roadblocks Encountered: 
